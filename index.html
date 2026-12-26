@@ -1,3 +1,61 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>TomaPC — Atualizações</title></head>
-<body><p>Publicando as atualizações do TomaPC…</p></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TomaPC 1.3.0 — Atualizações</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0c0d0f; color: #f2f3f5; font: 15px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .2px; font-size: 20px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: #ff4438; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 22px 0 6px; letter-spacing: -0.5px; }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  p { margin: 0 0 10px; color: #c9ccd2; }
+  .sub { color: #9a9fa8; margin-bottom: 26px; }
+  .card { background: #141518; border: 1px solid #24272d; border-radius: 10px; padding: 20px; margin: 16px 0; }
+  .btn { display: inline-block; background: #d92b23; color: #fff; text-decoration: none; font-weight: 600; padding: 11px 18px; border-radius: 7px; margin: 4px 0 8px; }
+  .btn:hover { background: #ff4438; }
+  .meta { display: grid; grid-template-columns: 120px 1fr; gap: 6px 14px; margin: 14px 0 0; }
+  .meta dt { color: #8a8f98; }
+  .meta dd { margin: 0; word-break: break-all; }
+  code { font: 13px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; color: #f2f3f5; }
+  a { color: #ff6b61; }
+  footer { margin-top: 28px; color: #8a8f98; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="dot"></span> TomaPC</div>
+  <h1>Atualizações do TomaPC</h1>
+  <p class="sub">Versão mais recente publicada: <strong>1.3.0</strong>.</p>
+
+  <section class="card">
+    <h2>Baixar o instalador</h2>
+    <a class="btn" href="https://github.com/tgcgore-cyber/tomapc-updates/releases/download/v1.3.0/TomaPC-Setup-1.3.0.exe">Baixar TomaPC-Setup-1.3.0.exe</a>
+    <dl class="meta">
+      <dt>Versão</dt><dd>1.3.0</dd>
+      <dt>Tamanho</dt><dd>109766496 bytes (104,7 MB)</dd>
+      <dt>SHA-256</dt><dd><code>8dd5ffee97583ab0d80e8093eb3408a4e14f9bb3d6ad23ca18c14f01f51ee20d</code></dd>
+      <dt>Publicado em</dt><dd>2026-12-26 00:06:19 UTC</dd>
+      <dt>Release</dt><dd><a href="https://github.com/tgcgore-cyber/tomapc-updates/releases/tag/v1.3.0">v1.3.0</a></dd>
+      <dt>Manifesto</dt><dd><a href="https://tgcgore-cyber.github.io/tomapc-updates/latest.json">latest.json</a></dd>
+    </dl>
+  </section>
+
+  <section class="card"><h2>Novidades da versão 1.3.0</h2><p>Servidor de atualizações próprio integrado ao app, com configuração do endereço em Configurações e origem do servidor visível em Atualizações e no diagnóstico do Perfil. Notas da versão e metadados do instalador (tamanho e SHA-256) agora aparecem em bloco próprio. Checagem automática mais robusta: ao salvar um novo servidor, o app valida a URL (HTTPS; HTTP apenas em servidor local) e consulta o manifesto na hora.</p></section>
+
+  <section class="card">
+    <h2>Como o TomaPC se atualiza</h2>
+    <p>O aplicativo instalado consulta o manifesto <code>latest.json</code> por HTTPS, baixa o instalador desta página, confere tamanho e SHA-256, instala em silêncio e reabre na versão nova. Seus dados locais são preservados.</p>
+    <p>Para conferir o arquivo baixado no Windows:</p>
+    <p><code>Get-FileHash .\TomaPC-Setup-1.3.0.exe -Algorithm SHA256</code></p>
+    <p>O executável não é assinado digitalmente; o Windows SmartScreen pode exibir um aviso na primeira execução.</p>
+  </section>
+
+  <footer>Repositório de atualizações: <a href="https://github.com/tgcgore-cyber/tomapc-updates">github.com/tgcgore-cyber/tomapc-updates</a></footer>
+</main>
+</body>
+</html>
