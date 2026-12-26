@@ -1,0 +1,8 @@
+{
+  "version": "1.3.0",
+  "url": "https://github.com/tgcgore-cyber/tomapc-updates/releases/download/v1.3.0/TomaPC-Setup-1.3.0.exe",
+  "sha256": "8dd5ffee97583ab0d80e8093eb3408a4e14f9bb3d6ad23ca18c14f01f51ee20d",
+  "size": 109766496,
+  "notes": "Servidor de atualizações próprio integrado ao app, com configuração do endereço em Configurações e origem do servidor visível em Atualizações e no diagnóstico do Perfil. Notas da versão e metadados do instalador (tamanho e SHA-256) agora aparecem em bloco próprio. Checagem automática mais robusta: ao salvar um novo servidor, o app valida a URL (HTTPS; HTTP apenas em servidor local) e consulta o manifesto na hora.",
+  "publishedAt": "2026-12-26T00:06:19.900Z"
+}
